@@ -155,7 +155,7 @@ beacon/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/beacon.git
+git clone https://github.com/<SUHANIKUMARI100>/beacon.git
 cd beacon
 ```
 
@@ -266,15 +266,18 @@ Beacon AI is built around the idea that AI-driven infrastructure actions need ov
 > - Audit history
 
 ```markdown
-![Dashboard](docs/images/dashboard.png)
-```
+![Dashboard]<img width="1886" height="975" alt="Screenshot 2026-12-20 144420" src="https://github.com/user-attachments/assets/31f8abd0-2b7e-4786-8762-8aad6256ba6f" />
+
+
 
 ---
 
 ## Author
 
-**<Your Name>**
-GitHub: [@your-username](https://github.com/your-username)
-LinkedIn: [your-profile](https://www.linkedin.com/in/your-profile)
+**<SUAHNI KUMARI>**
+GitHub: [@](https://github.com/SUHANIKUMARI100)
+LinkedIn:( www.linkedin.com/in/suhani-kumari-a8289b328)
+
+
 
 Built as an AI-powered full-stack incident management project, with a focus on AI integration, backend engineering, and safe automation.
