@@ -1,0 +1,17 @@
+backend/.env
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+frontend/node_modules/
+frontend/dist/
+data/logs/
+backend/data/
+.git/
+.vscode/
+.idea/
+*.log
